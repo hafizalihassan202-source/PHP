@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/bootstrap.css">
+</head>
+<body>
+   
+    <body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-12 col-lg-4" style="width: 70%;">
+                <div class="card shadow">
+                    <div class="card-header bg-success text-white text-center">
+                        <h3 class="mb-0">Login Page</h3>
+                    </div>
+                    <div class="card-body">
+                        <form method="post" action="process.php">
+                            <div class="row">
+                            <div class="mb-3 col-6">
+                                <label for="STD name1" class="form-label">Student Name</label>
+                                <input type="text" class="form-control " id="username" name="1first" placeholder="First Name"
+                                required>
+                            </div>
+                            <div class="mb-3 col-6">
+                                <label for="STD name2" class="form-label text-white">Student Name2</label>
+                                <input type="text" class="form-control" id="email" name="1last" placeholder="Last Name" required>
+                            </div>
+                            </div>
+                            <div class="row">
+                            <div class="mb-3 col-6">
+                                <label for="PRT name1" class="form-label">Parent Name</label>
+                                <input type="text" class="form-control " id="username" name="2first" placeholder="First Name"
+                                required>
+                            </div>
+                            <div class="mb-3 col-6">
+                                <label for="PRT name2" class="form-label text-white">Parent Name2</label>
+                                <input type="text" class="form-control" id="email" name="2last" placeholder="Last Name" required>
+                            </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="PRT number" class="form-label">Parent Number</label>
+                                <input type="number" class="form-control" id="confirmPassword" name="phone" placeholder="Enter your parent number" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="confirmPassword" name="email" placeholder="Enter your E-mail" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="STD age" class="form-label">Age</label>
+                                <input type="number" class="form-control" id="confirmPassword" name="age" placeholder="What is your age ?" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="Sport" class="form-label">Sport</label>
+                                <input type="text" class="form-control" id="confirmPassword" name="sport" placeholder="Type of Sport you want to participate" required>
+                            </div>
+                            <div class="d-grid">
+                                <button type="submit" name="register" class="btn btn-success">Login</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+    <script src="/bootstrap.bundle.js"></script>
+</body>
+</html>
